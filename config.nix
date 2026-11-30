@@ -214,6 +214,10 @@ let
     # For example, if you use the `openssl` crate, `pkgs.pkg-config` and
     # `pkgs.openssl` are automatically added as buildInputs.
     autoCrateSpecificOverrides = attrs0.autoCrateSpecificOverrides or true;
+
+    # When true, compiler warnings and other rendered diagnostics from cargo's
+    # build output are printed to the build log even when the build succeeds.
+    showBuildWarnings = attrs0.showBuildWarnings or false;
   };
 
   argIsAttrs =
@@ -317,6 +321,7 @@ let
       copyDocsToSeparateOutput
       removeReferencesToSrcFromDocs
       autoCrateSpecificOverrides
+      showBuildWarnings
 
       postInstall
       ;
