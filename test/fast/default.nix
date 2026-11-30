@@ -17,6 +17,7 @@
   openssl = pkgs.callPackage ./openssl { inherit naersk; };
   post-install-hook = pkgs.callPackage ./post-install-hook { inherit naersk; };
   readme = pkgs.callPackage ./readme { inherit naersk; };
+  show-build-warnings = pkgs.callPackage ./show-build-warnings { inherit naersk; };
   simple-dep = pkgs.callPackage ./simple-dep { inherit naersk; };
   simple-dep-patched = pkgs.callPackage ./simple-dep-patched { inherit naersk; };
   symlinks = pkgs.callPackage ./symlinks { inherit naersk; };

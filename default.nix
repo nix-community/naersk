@@ -60,6 +60,7 @@ let
               copyBinsFilter = ".";
               copyDocsToSeparateOutput = false;
               postInstall = false;
+              showBuildWarnings = false;
               builtDependencies = [];
             };
         in
